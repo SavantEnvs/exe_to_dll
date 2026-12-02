@@ -1,0 +1,11 @@
+project: savantenvs/exe_to_dll
+target: exe_to_dll
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/exe_to_dll/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_exe_to_dll
+    libfuzzer: true
+    timeout: 5
